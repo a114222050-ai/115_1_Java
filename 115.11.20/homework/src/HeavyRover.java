@@ -15,13 +15,10 @@ public class HeavyRover extends Rover {
     // 建構子：建立重型探測車；能源與樣本交給父類別 Rover 保存。
     public HeavyRover(int energy, int samples) {
         super(energy, samples);
-        // 上一行已寫好：先呼叫 Rover 的建構子，由 Rover 保存能源、樣本，並把行動次數設為 0。
-        // 接著請在這裡設定 HeavyRover 自己才有的欄位：鑽探次數的初始值。
         drillCount = 0;
     }
 
     // getDrillCount：回傳成功鑽探的次數。
-    // 在上方補好鑽探次數欄位後，改成回傳那個欄位。
     public int getDrillCount() { return drillCount; }
 
     // drill：鑽探一次，回傳結果字串（「成功」「能源不足」或「任務已停止」）。
