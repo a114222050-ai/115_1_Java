@@ -11,7 +11,15 @@ public class CompareMissions {
         // TODO 3：兩次分別建立Rover型態參考、新車與新Mission。
         // 一般車與重型車各run同一份script一次，再呼叫已提供的show，
         // 標籤分別用"一般探測車"與"重型探測車"。
-        System.out.println("尚未完成：請建立兩個獨立任務");
+        Rover normalRover = new Rover(20, 0);
+        Mission normalMission = new Mission(normalRover);
+        normalMission.run(script);
+        show("一般探測車", normalRover, normalMission, script.length);
+
+        Rover heavyRover = new HeavyRover(20, 0);
+        Mission heavyMission = new Mission(heavyRover);
+        heavyMission.run(script);
+        show("重型探測車", heavyRover, heavyMission, script.length);
     }
 
     // show：印出一台車的完整報表：標題、任務回放、指令次數、摘要、最終狀態與電量百分比。
